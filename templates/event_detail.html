@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{{ event[1] }}</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<header class="main-header">
+    <div class="header-left">
+        <img src="{{ url_for('static', filename='images/geu_text_logo.png') }}" alt="GEU Logo">
+    </div>
+
+    <div class="header-center">
+        <h1>GRAPHIC ERA DEEMED TO BE UNIVERSITY</h1>
+        <p><i>Transforming Dreams into Reality</i></p>
+    </div>
+
+    <div class="header-right">
+    <a href="/login" class="header-btn login">Login</a>
+    <a href="/register" class="header-btn register">Register</a>
+    <img src="{{ url_for('static', filename='images/geu_circle_logo.png') }}">
+</div>
+
+</header>
+
+
+
+
+<div class="container">
+
+<img src="/static/uploads/{{ event[6] }}" class="poster">
+
+<p>{{ event[2] }}</p>
+
+<p><b>Department:</b> {{ event[3] }}</p>
+<p><b>Date:</b> {{ event[4] }} ({{ event[5] }})</p>
+<p><b>Time:</b> {{ event[6] }}</p>
+<a href="{{ event[8] }}" target="_blank">
+    <button>Register for Event</button>
+</a>
+
+<a href="/dashboard" class="btn">Back</a>
+
+</div>
+</body>
+</html>

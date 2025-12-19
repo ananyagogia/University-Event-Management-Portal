@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Graphic Era University | Event Portal</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<header class="main-header">
+    <div class="header-left">
+        <img src="{{ url_for('static', filename='images/geu_text_logo.png') }}" alt="GEU Logo">
+    </div>
+
+    <div class="header-center">
+        <h1>GRAPHIC ERA DEEMED TO BE UNIVERSITY</h1>
+        <p><i>Transforming Dreams into Reality</i></p>
+    </div>
+
+    <div class="header-right">
+    <a href="/login" class="header-btn login">Login</a>
+    <a href="/register" class="header-btn register">Register</a>
+    <img src="{{ url_for('static', filename='images/geu_circle_logo.png') }}">
+</div>
+
+</header>
+
+
+<div class="container">
+
+    <h2 style="text-align:center;">
+        Welcome to the Official College Event Management Portal
+    </h2>
+
+    <p style="text-align:center; font-size:18px;">
+        Discover • Participate • Excel
+    </p>
+
+    <hr>
+
+    <h2 style="text-align:center;">Student Societies & Clubs</h2>
+
+    <!-- SOCIETIES GRID -->
+    <div style="
+        display:grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap:25px;
+        margin-top:30px;
+    ">
+
+        <!-- 1 -->
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b">
+            <h3>Alankrit</h3>
+            <p>
+                The Cultural Society
+            </p>
+        </div>
+
+        <!-- 2 -->
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a">
+            <h3>Kavyanjali</h3>
+            <p>Literary Club</p>
+        </div>
+
+        <!-- 3 -->
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f">
+            <h3>PaperTech</h3>
+            <p>Art & Craft Society</p>
+        </div>
+
+        <!-- 4 -->
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1529070538774-1843cb3265df">
+            <h3>DebSoc</h3>
+            <p>Debating Society</p>
+        </div>
+
+        <!-- 5 -->
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1509099836639-18ba1795216d">
+            <h3>NSS</h3>
+            <p>National Service Scheme</p>
+        </div>
+
+        <!-- 6 -->
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c">
+            <h3>The Humanitarian Club</h3>
+            <p>Service • Empathy • Impact</p>
+        </div>
+
+        <!-- 7 -->
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4">
+            <h3>Swaragini</h3>
+            <p>Music & Singing Society</p>
+        </div>
+
+        <!-- 8 -->
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1508609349937-5ec4ae374ebf">
+            <h3>Rangmanch</h3>
+            <p>Theatre & Drama Society</p>
+        </div>
+
+        <!-- 9 -->
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df">
+            <h3>Youth Parliament Society</h3>
+            <p>Leadership • Policy • Debate</p>
+        </div>
+
+        <!-- 10 -->
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1565373677928-90e963765eac?auto=format&fit=crop&w=800&q=60">
+
+            <h3>SPE</h3>
+            <p>Society of Petroleum Engineers</p>
+        </div>
+
+    </div>
+
+
+
+</div>
+
+</body>
+</html>
+<footer class="support-footer">
+    <div class="support-container">
+
+        <div class="support-box">
+            <h3>📍 Address</h3>
+            <p>
+                566/6, Bell Road, Society Area<br>
+                Clement Town, Dehradun<br>
+                Uttarakhand – 248002
+            </p>
+        </div>
+
+        <div class="support-box">
+            <h3>📞 Contact</h3>
+            <p>
+                Toll Free: 1800 270 1280<br>
+                Phone: +91 135 2646000
+            </p>
+        </div>
+
+        <div class="support-box">
+            <h3>📧 Email</h3>
+            <p>
+                enquiry@geu.ac.in<br>
+                support@geu.ac.in
+            </p>
+        </div>
+
+    </div>
+
+    <p class="copyright">
+        © 2025 Graphic Era (Deemed to be University)
+    </p>
+</footer>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Event Manager Panel</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+
+<header class="main-header">
+    <div class="header-left">
+        <img src="{{ url_for('static', filename='images/geu_text_logo.png') }}" alt="GEU Logo">
+    </div>
+
+    <div class="header-center">
+        <h1>GRAPHIC ERA DEEMED TO BE UNIVERSITY</h1>
+        <p><i>Transforming Dreams into Reality</i></p>
+    </div>
+
+    <div class="header-right">
+    <a href="/login" class="header-btn login">Login</a>
+    <a href="/register" class="header-btn register">Register</a>
+    <img src="{{ url_for('static', filename='images/geu_circle_logo.png') }}">
+</div>
+
+</header>
+
+
+
+<div class="container">
+
+<h2>Add New Event</h2>
+
+<form method="post" enctype="multipart/form-data">
+
+    <label>Event Title</label>
+    <input type="text" name="title" required>
+
+    <label>Description</label>
+    <textarea name="description" required></textarea>
+
+    <label>Department</label>
+    <input type="text" name="department" required>
+
+    <label>Date</label>
+    <input type="date" name="date" required>
+
+    <label>Day</label>
+    <input type="text" name="day" placeholder="Monday / Tuesday" required>
+
+    <label>Time</label>
+    <input type="time" name="time" required>
+
+    <label>Event Poster</label>
+    <input type="file" name="poster" required>
+
+    <label>Registration Link</label>
+<input type="url" name="reg_link"
+       placeholder="https://forms.google.com/..." required>
+
+
+    <button type="submit">Add Event</button>
+</form>
+
+<hr>
+
+<h2>Existing Events</h2>
+
+<div class="grid">
+{% for e in events %}
+    <div class="card">
+        <img src="/static/uploads/{{ e[6] }}">
+        <h3>{{ e[1] }}</h3>
+        <p>{{ e[2] }}</p>
+        <p><b>{{ e[3] }}</b></p>
+        <p>{{ e[4] }} ({{ e[5] }}) at {{ e[6] }}</p>
+        <a href="/admin/delete/{{ e[0] }}" class="danger">Delete</a>
+    </div>
+{% endfor %}
+</div>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Register</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+
+<header class="main-header">
+    <div class="header-left">
+        <img src="{{ url_for('static', filename='images/geu_text_logo.png') }}" alt="GEU Logo">
+    </div>
+
+    <div class="header-center">
+        <h1>GRAPHIC ERA DEEMED TO BE UNIVERSITY</h1>
+        <p><i>Transforming Dreams into Reality</i></p>
+    </div>
+
+    <div class="header-right">
+    <a href="/login" class="header-btn login">Login</a>
+    <a href="/register" class="header-btn register">Register</a>
+    <img src="{{ url_for('static', filename='images/geu_circle_logo.png') }}">
+</div>
+
+</header>
+
+
+
+<div class="container">
+<h2>Student Registration</h2>
+
+<form method="post">
+
+    <label>Name</label>
+    <input type="text" name="name" required>
+
+    <label>Year</label>
+    <input type="text" name="year" placeholder="1st / 2nd / 3rd / 4th" required>
+
+    <label>Semester</label>
+    <input type="text" name="semester" required>
+
+    <label>Department</label>
+    <input type="text" name="department" required>
+
+    <label>Interests (comma separated)</label>
+    <input type="text" name="interests" placeholder="AI,Web,Technical" required>
+
+    <label>Email</label>
+    <input type="email" name="email" required>
+
+    <label>Password</label>
+    <input type="password" name="password" required>
+
+    <button type="submit">Register</button>
+
+</form>
+
+<p>Already registered? <a href="/login">Login here</a></p>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,262 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    background-image: url("../static/images/geu_bg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+header {
+    background: rgba(0, 33, 71, 0.85);
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+.container {
+    width: 85%;
+    margin: auto;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.92);
+    border-radius: 12px;
+}
+
+.card {
+    background: white;
+    border-radius: 12px;
+    padding: 15px;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    text-align: center;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 18px rgba(0,0,0,0.15);
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 12px;
+}
+
+.card h3 {
+    margin: 8px 0 4px 0;
+    color: #002147;
+}
+
+.card p {
+    margin: 0;
+    font-size: 15px;
+    color: #555;
+}
+
+button {
+    background: #002147;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 8px;
+    margin: 5px 0;
+}
+
+/* ---------- GRID LAYOUT FOR EVENTS ---------- */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    margin-top: 20px;
+}
+
+/* ---------- DASHBOARD CARD CONTENT FIX ---------- */
+.card div {
+    text-align: left;
+}
+
+/* ---------- BUTTON HOVER ---------- */
+button:hover {
+    background: #00162f;
+}
+
+/* ---------- EVENT DETAIL POSTER ---------- */
+.poster {
+    width: 100%;
+    max-height: 350px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+/* ---------- LINKS ---------- */
+a {
+    text-decoration: none;
+}
+
+/* ---------- MOBILE FRIENDLY ---------- */
+@media (max-width: 600px) {
+    .container {
+        width: 95%;
+    }
+
+    .card img {
+        height: 160px;
+    }
+}
+
+/* ---------- MAIN HEADER ---------- */
+.main-header {
+    background: #002147;
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.header-left img {
+    height: 55px;
+}
+
+.header-center {
+    text-align: center;
+    flex: 1;
+}
+
+.header-center h1 {
+    margin: 0;
+    font-size: 24px;
+    letter-spacing: 1px;
+}
+
+.header-center p {
+    margin: 4px 0 0;
+    font-size: 14px;
+    font-style: italic;
+}
+
+/* ---------- HEADER RIGHT (LOGO + BUTTONS) ---------- */
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.header-right img {
+    height: 52px;
+}
+
+/* ---------- INTERACTIVE LOGIN / REGISTER BUTTONS ---------- */
+.header-btn {
+    padding: 10px 22px;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 30px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+    display: inline-block;
+}
+
+/* LOGIN */
+.header-btn.login {
+    background: #ffffff;
+    color: #002147;
+}
+
+.header-btn.login:hover {
+    background: #e6e6e6;
+    transform: translateY(-2px);
+}
+
+/* REGISTER */
+.header-btn.register {
+    background: linear-gradient(135deg, #28a745, #20c997);
+    color: white;
+}
+
+.header-btn.register:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(40,167,69,0.6);
+}
+
+/* CLICK EFFECT */
+.header-btn:active {
+    transform: scale(0.95);
+}
+
+/* ---------- TOP BAR (UNCHANGED, OPTIONAL) ---------- */
+.top-bar {
+    background: #0b0b0b;
+    color: #ddd;
+    padding: 6px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+}
+
+.top-bar-left span {
+    margin-right: 15px;
+}
+
+.top-bar-right a {
+    color: #ddd;
+    margin-left: 15px;
+    padding: 5px 10px;
+    border-radius: 4px;
+    transition: background 0.3s;
+}
+
+.top-bar-right a:hover {
+    background: #1f1f1f;
+}
+
+/* ---------- SUPPORT FOOTER ---------- */
+.support-footer {
+    background: #2e2e2e;
+    color: #ddd;
+    padding: 40px 20px 20px;
+    margin-top: 60px;
+}
+
+.support-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.support-box {
+    width: 280px;
+    margin-bottom: 20px;
+}
+
+.support-box h3 {
+    color: #4caf50;
+    margin-bottom: 10px;
+}
+
+.support-box p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.support-footer .copyright {
+    text-align: center;
+    margin-top: 25px;
+    font-size: 13px;
+    color: #aaa;
+}

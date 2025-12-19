@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<header class="main-header">
+    <div class="header-left">
+        <img src="{{ url_for('static', filename='images/geu_text_logo.png') }}" alt="GEU Logo">
+    </div>
+
+    <div class="header-center">
+        <h1>GRAPHIC ERA DEEMED TO BE UNIVERSITY</h1>
+        <p><i>Transforming Dreams into Reality</i></p>
+    </div>
+
+    <div class="header-right">
+    <a href="/login" class="header-btn login">Login</a>
+    <a href="/register" class="header-btn register">Register</a>
+    <img src="{{ url_for('static', filename='images/geu_circle_logo.png') }}">
+</div>
+
+</header>
+
+
+
+<div class="container">
+<h2>Student Login</h2>
+
+<form method="post">
+
+    <label>Email</label>
+    <input type="email" name="email" placeholder="Enter your university email" required>
+
+    <label>Password</label>
+    <input type="password" name="password" required>
+
+    <button type="submit">Login</button>
+
+</form>
+<hr>
+
+<p>
+    New user? <a href="/register">Create an account</a>
+</p>
+
+</div>
+
+</body>
+</html>

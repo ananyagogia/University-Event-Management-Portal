@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+
+<header class="main-header">
+    <div class="header-left">
+        <img src="{{ url_for('static', filename='images/geu_text_logo.png') }}" alt="GEU Logo">
+    </div>
+
+    <div class="header-center">
+        <h1>GRAPHIC ERA DEEMED TO BE UNIVERSITY</h1>
+        <p><i>Transforming Dreams into Reality</i></p>
+    </div>
+
+    <div class="header-right">
+    <a href="/login" class="header-btn login">Login</a>
+    <a href="/register" class="header-btn register">Register</a>
+    <img src="{{ url_for('static', filename='images/geu_circle_logo.png') }}">
+</div>
+
+</header>
+
+
+
+<div class="container">
+
+    <h2>Welcome, {{ user[1] }}</h2>
+    <p>
+        <strong>Department:</strong> {{ user[4] }} |
+        <strong>Year:</strong> {{ user[2] }} |
+        <strong>Semester:</strong> {{ user[3] }}
+    </p>
+
+    <hr>
+
+    <!-- AI RECOMMENDATIONS -->
+    <h2>✨ Recommended Events for You</h2>
+
+    {% if recommended %}
+        {% for e, score in recommended %}
+            {% if score > 0 %}
+            <div class="card">
+                <img src="/static/uploads/{{ e[7] }}" alt="Event Poster">
+
+                <div>
+                    <h3>{{ e[1] }}</h3>
+                    <p>{{ e[2][:120] }}...</p>
+                    <p>
+                        <strong>Date:</strong> {{ e[4] }} ({{ e[5] }}) |
+                        <strong>Time:</strong> {{ e[6] }}
+                    </p>
+
+                    <a href="/event/{{ e[0] }}">
+                        <button>View Details</button>
+                    </a>
+                </div>
+            </div>
+            {% endif %}
+        {% endfor %}
+    {% else %}
+        <p>No recommendations available yet.</p>
+    {% endif %}
+
+    <hr>
+
+    <!-- ALL EVENTS -->
+    <h2>📅 All Upcoming Events</h2>
+
+    {% for e in events %}
+    <div class="card">
+        <img src="/static/uploads/{{ e[7] }}" alt="Event Poster">
+
+        <div>
+            <h3>{{ e[1] }}</h3>
+            <p>{{ e[2][:120] }}...</p>
+
+            <p>
+                <strong>Organizing Dept:</strong> {{ e[3] }} <br>
+                <strong>Date:</strong> {{ e[4] }} ({{ e[5] }}) |
+                <strong>Time:</strong> {{ e[6] }}
+            </p>
+
+            <a href="/event/{{ e[0] }}">
+                <button>View & Register</button>
+            </a>
+            <a href="{{ e[8] }}" target="_blank">
+    <button>Register Now</button>
+</a>
+
+        </div>
+    </div>
+    {% endfor %}
+
+    <br>
+
+    <a href="/logout">
+        <button>Logout</button>
+    </a>
+
+</div>
+
+</body>
+</html>
